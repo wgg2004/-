@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Romantic Heart",
+  "description": "A visually stunning and romantic interactive webpage featuring a particle heart animation and an AI-powered love letter generator.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
